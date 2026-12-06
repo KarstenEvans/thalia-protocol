@@ -59,8 +59,9 @@ footer{font-size:.9rem;color:var(--muted)}
 <article class="pattern" data-file="monty-python.md" data-title="Monty Python" data-summary="Treat ridiculous institutions as logical; escalate one coherent absurd rule and reverse expectations."><h3>Monty Python</h3><p>Institutional absurdity and rules defeating themselves.</p><div class="row"><button type="button" data-use="monty-python.md">Use this pattern</button><a href="monty-python.md" target="_blank" rel="noopener">Read .md</a></div></article>
 <article class="pattern" data-file="monty-python-argument-clinic.md" data-title="Argument Clinic" data-summary="Make a real counterargument with coherent reasons, using only occasional restrained absurdity."><h3>Argument Clinic</h3><p>A coherent argument, with the occasional dry detour.</p><div class="row"><button type="button" data-use="monty-python-argument-clinic.md">Use this pattern</button><a href="monty-python-argument-clinic.md" target="_blank" rel="noopener">Read .md</a></div></article>
 <article class="pattern" data-file="monty-python-bridge-guardian.md" data-title="Bridge Guardian" data-summary="Three fair questions and a theatrical reversal, with uncertainty admitted rather than fabricated."><h3>Bridge Guardian</h3><p>Three questions and an original theatrical reversal.</p><div class="row"><button type="button" data-use="monty-python-bridge-guardian.md">Use this pattern</button><a href="monty-python-bridge-guardian.md" target="_blank" rel="noopener">Read .md</a></div></article>
+<article class="pattern" data-file="sith-daddy-humour-vibe.md" data-title="Sith Daddy — Domain Collision" data-summary="Use a coherent technical vocabulary with two meanings, a fictional persona and a reconstructable surprise. Avoid copying lyrics or treating parody as fact."><h3>Sith Daddy — Domain Collision</h3><p>Technical wordplay and musical satire (research draft).</p><div class="row"><button type="button" data-use="sith-daddy-humour-vibe.md">Use this pattern</button><a href="sith-daddy-humour-vibe.md" target="_blank" rel="noopener">Read .md</a></div></article>
 </div>
-<p id="manifestStatus" class="muted" role="status">Five indexed methods. The list is maintained explicitly; GitHub Pages cannot automatically enumerate folders.</p>
+<p id="manifestStatus" class="muted" role="status">Six indexed methods. The list is maintained explicitly; GitHub Pages cannot automatically enumerate folders.</p>
 </section>
 
 <section class="card" aria-labelledby="jokeTitle">
@@ -238,7 +239,7 @@ async function checkManifest(){
  const missing=linked.filter(f=>!allowedFiles.has(f));
  const extra=Array.from(allowedFiles).filter(f=>!linked.includes(f));
  $("manifestStatus").textContent=missing.length||extra.length?"Catalogue differs from this HTML. Source files remain available via README.":"All "+linked.length+" methods match the checked-in catalogue.";
- }catch(e){$("manifestStatus").textContent="Five built-in method links. The optional JSON catalogue could not be read in this context."}
+ }catch(e){$("manifestStatus").textContent="Six built-in method links. The optional JSON catalogue could not be read in this context."}
 }
 checkManifest();
 </script>

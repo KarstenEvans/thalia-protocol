@@ -16,16 +16,16 @@ The existing `thalia-humour.htm` human-facing app and `KarstenEvans/aletheia-app
 
 ## Source of truth
 - `humour-base/README.md`: human research catalogue / provenance.
-- `humour-base/patterns.json`: explicit machine-readable index with five published Markdown method paths.
+- `humour-base/patterns.json`: explicit machine-readable index with six published Markdown method paths.
 - `humour-base/*.md`: patterns, not audio or runtime code.
-- `humour-base/index.html`: static browser interface, with five hardcoded anchor/button fallbacks if manifest cannot be fetched.
+- `humour-base/index.html`: static browser interface, with six hardcoded anchor/button fallbacks if manifest cannot be fetched.
 - `THALIA_PROTOCOL.md`, `AGENTS.md`, `thalia-humour-app.md`: authoritative scope and behaviour.
 
 **Static rule:** GitHub Pages cannot enumerate repository folders in a browser. Update both `patterns.json` and the HTML's fallback cards when a new method is published. Never invent a missing method or rely on an unauthenticated public GitHub API directory call for normal site use.
 
 ## Screen and interaction
 1. Header explains patterns, originality, and the three-action KISS workflow.
-2. Five cards, each with *Use this pattern* and a direct **Read .md** link. Selecting fetches the chosen local Markdown as untrusted research data; failures show a useful status and retain a compact-summary prompt.
+2. Six cards, each with *Use this pattern* and a direct **Read .md** link. Selecting fetches the chosen local Markdown as untrusted research data; failures show a useful status and retain a compact-summary prompt.
 3. Optional topic input. **Prepare request** constructs a prompt for exactly **one** original 80–160 word joke. **Copy request** uses clipboard when permission allows; fallback selects text manually. Plain links to independent AI services.
 4. **Try local Chrome AI (experimental)** is user-initiated, tests `window.LanguageModel`, checks availability, asks permission before a model download, and attempts a single draft; it has no web-research guarantee, never assumes factual verification and clearly reports unavailable/failures. An extracted short method excerpt is used to limit context. No API keys.
 5. **Tell it** accepts pasted or on-device-generated text, offers installed speech voice, rate, speak/pause/resume/stop. Uses browser `SpeechSynthesisUtterance` and reports errors and unsupported platforms. No voice cloning, no audio blobs.
@@ -37,7 +37,7 @@ The selected Markdown is fetched from same-directory `*.md`, added as **quoted r
 There is **no Cloudflare Worker integration**: no verified endpoint, authentication/cost controls or cross-origin permissions were supplied. Future OPT3-style integration would require explicit review, a public API contract, safe origin controls, request limits, financial exposure limits, host-side secrets, and live tests. Do not place credentials in static HTML.
 
 ## Acceptance checks
-- `index.html` exists and uses the exact five Markdown names in `patterns.json`; all method files exist in the current Git tree.
+- `index.html` exists and uses the exact six Markdown names in `patterns.json`; all method files exist in the current Git tree.
 - Inline JavaScript syntax parses and static links point to existing repo paths.
 - Selecting a pattern sets its name and shows the appropriate Markdown when hosted over HTTPS; if the fetch fails, compact fallback produces a usable prompt.
 - Copy works in HTTPS contexts or selects text for a manual copy.

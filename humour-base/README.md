@@ -16,6 +16,8 @@
 | Python / Argument Clinic | [monty-python-argument-clinic.md](monty-python-argument-clinic.md) | Copy of the existing authorised Aletheia sketch's Humour Method | v0.2 existing research, separate sketch-specific key |
 | Python / Bridge Guardian | [monty-python-bridge-guardian.md](monty-python-bridge-guardian.md) | Copy of the existing authorised Aletheia sketch's Humour Method | v0.1 existing research, separate sketch-specific key |
 
+| Sith Daddy / Domain Collision | [sith-daddy-humour-vibe.md](sith-daddy-humour-vibe.md) | GP-YOU listener account and public source coverage | v0.1 **research draft**, full lyrics and audio unverified |
+
 ## What is a Humour Pattern?
 
 A portable explanation of **why** something is funny. Analyse Humour Gap, Vehicle, Engine, audience reconstruction, pacing, expectation and surprise, empathy, what fails, source evidence, uncertainties and how to create **original** new humour. Names of artists/programmes identify research subjects, not licenses to imitate dialogue, catchphrases, mannerisms or existing routines.
