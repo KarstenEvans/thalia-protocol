@@ -605,3 +605,42 @@ Do not quote, reconstruct, or closely imitate any existing Dave Allen routine.
 **Primary comic equation:**
 
 `ordinary reality + patient scrutiny + literal logic + authority contradiction + delayed reversal = laughter`
+
+
+---
+
+## 17. Research supplement 0.1 — Memory, recognition and compact humour
+
+**Date:** 2026-12-07  
+**Status:** Research supplement to the recovered draft; the original pattern above is preserved.
+
+### Research leads and provenance
+
+A cross-AI discussion supplied recollections and descriptions of possible Dave Allen material involving everyday memory lapses, word retrieval, missing names and faces, forgetting a purpose after entering a room, misplaced glasses, and delayed recall. These are retained as useful research leads, not certified verbatim transcripts. Personal recollection and AI-supplied descriptions can inform a research hypothesis without being treated as false merely because an independent source has not yet been located.
+
+A documented academic source is Francisco Yus (2005), *Dave Allen's stand-up monologues: An epidemiological approach*, in J. Mateo and F. Yus (eds.), *Thistles. A homage to Brian Hughes. Volume 2: Essays in Memoria*, pp. 881–897. See [author's publication list](https://sites.google.com/site/franciscoyus/publications/chapters) and [paper](https://personal.ua.es/francisco.yus/site/allen.pdf). Yus examines the pleasure of shared recognition: experiences believed to be private become recognisable as common human experiences. The study contains an example of the storyteller losing track of the purpose of an upstairs journey. Further candidate recordings and exact quotations require source-specific review only when useful.
+
+### ENGINE F — Recursive everyday cognition (PROPOSED)
+
+- Anchor in a familiar small cognitive or practical failure.
+- The narrator attempts a perfectly reasonable remedy.
+- The remedy depends on the capacity or object currently unavailable.
+- The audience recognises the resulting circularity.
+- A short reversal or topper may expose a second layer.
+
+Provisional label: **Cognitive Catch-22**. This is a descriptive hypothesis, not a newly established canonical Thalia engine. Examples can include forgotten passwords required for account recovery, missing tools needed to repair their storage, or a forgotten term for difficulty retrieving words. Humour should target the paradox rather than people experiencing disability or illness.
+
+### Vehicle expansion — Short forms as well as monologues
+
+The original pattern emphasises narrative delivery; retain this as one vehicle, not a mandatory length. The same abstract mechanisms can be compressed into an observational one-liner, a two-person exchange, a short anecdote, or a compact joke with a topper. A short form does not need a digression or an authority figure when recognition and reversal already provide a strong bridge.
+
+### Collaborative humour discovery (PROPOSED)
+
+Human and AI contributions can generate new associative links across successive turns. A punchline can become the next premise, and a new interpretation can reveal an additional humour gap. Record the chain of transferable mechanisms rather than claiming one participant originated the entire exchange.
+
+Original example, not attributed to Dave Allen: a financial rounding joke links small change to savings and then to a long sentence; the next conversational turn reveals the double meaning of sentence (grammar and punishment).
+
+### Laughter vector extension
+
+Recognition, empathy, self-deprecation, recursive absurdity and delayed reinterpretation. Ordinary human vulnerability can support shared laughter without mockery. Use Read The Room and the Truth Boundary, and keep the distinction between source quotations, recollection, interpretation and newly generated humour.
+
